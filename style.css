@@ -1,0 +1,44 @@
+*{
+    background-color: #f2f2e4;
+}
+#logo img{
+    height: 200px;
+    width: 100%;
+}
+#navbar li{
+font-size: large;
+}
+#what p{
+    width: 70%;
+    margin-top: 20px;
+}
+#what{
+    margin-top: 50px;
+}
+#structure{
+    margin-top: 50px;
+}
+#structure ol{
+margin-top: 20px;
+}
+#importance{
+    margin-top: 50px;
+}
+#importance ol{
+    margin-top: 20px;
+}
+#importance h1{
+    text-align: center;
+}
+#importance li{
+    margin-top: 10px;
+}
+#whatimg img{
+    height: 300px;
+   position: absolute;right: 0px;
+   margin-top: 37px;
+}
+#image img{
+    position: absolute;right: 0px;
+    margin-top: -200px;
+}
